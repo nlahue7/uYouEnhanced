@@ -23,7 +23,7 @@ on:
         type: string
       decrypted_youtube_url:
         description: "Direct URL of the decrypted YouTube IPA"
-        default: ""
+        default: "https://www.dropbox.com/scl/fi/5um8s2urxspb7edql8ikj/com.google.ios.youtube_v21.49.5_und3fined.ipa?rlkey=vpvawcgq94y3tzrv0d9npzpey&st=7o5rb3ho&dl=0"
         required: true
         type: string
       bundle_id:
